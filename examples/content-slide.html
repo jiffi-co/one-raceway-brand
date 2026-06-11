@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<title>One Raceway — Content Slide (16:9)</title>
+<link rel="stylesheet" href="../tokens/tokens.css" />
+<link rel="stylesheet" href="../fonts/fonts.css" />
+<style>
+  /* 16:9 content slide (1280×720). Light field, Dark Blue header bar with
+     reversed logo, three-column body, orange accents. */
+  * { box-sizing: border-box; margin: 0; }
+  body { display: grid; place-items: center; min-height: 100vh; background: #444; }
+  .slide {
+    width: 1280px; height: 720px;
+    background: var(--brand-bg-default);
+    color: var(--brand-text-primary);
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  header {
+    background: var(--brand-bg-brand);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 64px; height: 110px; flex-shrink: 0;
+  }
+  header h2 {
+    font-family: var(--type-display), sans-serif; font-weight: 700;
+    font-size: 36px; letter-spacing: -0.02em; color: var(--brand-text-inverse);
+  }
+  header img { height: 40px; }
+  .body { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px; padding: 56px 64px; }
+  .col .num {
+    font-family: var(--type-display), sans-serif; font-weight: 700;
+    font-size: 44px; color: var(--brand-accent-default); margin-bottom: 12px;
+  }
+  .col h3 {
+    font-family: var(--type-display), sans-serif; font-weight: 400;
+    font-size: 22px; letter-spacing: -0.02em; margin-bottom: 12px;
+    color: var(--brand-text-brand);
+  }
+  .col p {
+    font-family: var(--type-body), sans-serif; font-weight: 300;
+    font-size: 16px; line-height: 1.5; letter-spacing: 0.02em;
+    color: var(--brand-text-secondary);
+  }
+  footer {
+    margin-top: auto; padding: 0 64px 32px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: var(--type-body), sans-serif; font-weight: 300;
+    font-size: 13px; color: var(--brand-text-muted);
+  }
+  .speed-cut {
+    width: 56px; height: 6px; background: var(--brand-accent-default);
+    transform: skewX(var(--shape-skew));
+  }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <header>
+      <h2>Section heading</h2>
+      <img src="../logo/svg/logo-primary-colour-reverse.svg" alt="One Raceway" />
+    </header>
+    <div class="body">
+      <div class="col">
+        <div class="num">01</div>
+        <h3>First point</h3>
+        <p>Goldman for the headline, Montserrat Light for the explanation. Keep each column to two or three sentences.</p>
+      </div>
+      <div class="col">
+        <div class="num">02</div>
+        <h3>Second point</h3>
+        <p>Numbers render in Goldman Bold orange — the accent does the emphasis so the text never has to shout.</p>
+      </div>
+      <div class="col">
+        <div class="num">03</div>
+        <h3>Third point</h3>
+        <p>Surfaces stay white or Smoke; Dark Blue is for the header band and full-bleed feature slides only.</p>
+      </div>
+    </div>
+    <footer>
+      <span>One Raceway · The new home of racing</span>
+      <div class="speed-cut"></div>
+    </footer>
+  </div>
+</body>
+</html>

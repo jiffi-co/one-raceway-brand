@@ -1,0 +1,72 @@
+/* One Raceway base styles.
+   Import once at the app root. Pulls in tokens and fonts, then sets element defaults
+   that encode the Style Guide 2023.1 type system (desktop scale, mobile scale ≤768px). */
+
+@import "../tokens/tokens.css";
+@import "../fonts/fonts.css";
+
+:root {
+  color-scheme: light;
+}
+[data-brand-mode="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--brand-bg-default);
+  color: var(--brand-text-primary);
+  font-family: var(--type-body), system-ui, sans-serif;
+  font-weight: 300;
+  font-size: var(--type-scale-p2);
+  line-height: var(--type-leading-body);
+  letter-spacing: var(--type-tracking-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--type-display), system-ui, sans-serif;
+  line-height: var(--type-leading-heading);
+  letter-spacing: var(--type-tracking-heading);
+  margin: 0 0 var(--space-4);
+}
+
+/* Desktop scale — Goldman Bold for H1, Goldman Regular for H2–H6 (Style Guide 2023.1) */
+h1 { font-size: var(--type-scale-h1); font-weight: 700; }
+h2 { font-size: var(--type-scale-h2); font-weight: 400; }
+h3 { font-size: var(--type-scale-h3); font-weight: 400; }
+h4 { font-size: var(--type-scale-h4); font-weight: 400; }
+h5 { font-size: var(--type-scale-h5); font-weight: 400; }
+h6 { font-size: var(--type-scale-h6); font-weight: 400; }
+
+/* Mobile scale (Style Guide 2023.1) */
+@media (max-width: 768px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.75rem; }
+  h4 { font-size: 1.5rem; }
+  h5 { font-size: 1.25rem; }
+  h6 { font-size: 1rem; }
+  body { font-size: 0.875rem; }
+}
+
+p { margin: 0 0 var(--space-4); }
+
+a {
+  color: var(--brand-text-brand);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+::selection {
+  background: var(--palette-light-blue);
+  color: var(--palette-tarmac);
+}
+
+/* The speed cut — the brand's slanted edge, used on banners, dividers and highlights. */
+.speed-cut {
+  transform: skewX(var(--shape-skew));
+}
+.speed-cut > * {
+  transform: skewX(calc(-1 * var(--shape-skew)));
+}

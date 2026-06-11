@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<title>One Raceway — Title Slide (16:9)</title>
+<link rel="stylesheet" href="../tokens/tokens.css" />
+<link rel="stylesheet" href="../fonts/fonts.css" />
+<style>
+  /* 16:9 title slide (1280×720). Dark Blue field, The One cropped right,
+     Goldman Bold title, Montserrat Light support line. */
+  * { box-sizing: border-box; margin: 0; }
+  body { display: grid; place-items: center; min-height: 100vh; background: #444; }
+  .slide {
+    width: 1280px; height: 720px;
+    background: var(--brand-bg-brand);
+    color: var(--brand-text-inverse);
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 0 96px;
+  }
+  .the-one { position: absolute; right: -120px; top: -40px; height: 820px; opacity: 0.9; }
+  .logo { position: absolute; top: 56px; left: 96px; height: 56px; }
+  .kicker {
+    font-family: var(--type-body), sans-serif; font-weight: 600;
+    font-size: 16px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--palette-light-blue); margin-bottom: 24px;
+  }
+  h1 {
+    font-family: var(--type-display), sans-serif; font-weight: 700;
+    font-size: 72px; line-height: 1.15; letter-spacing: -0.02em;
+    max-width: 760px; margin-bottom: 24px; position: relative; z-index: 1;
+  }
+  .sub {
+    font-family: var(--type-body), sans-serif; font-weight: 300;
+    font-size: 22px; line-height: 1.4; letter-spacing: 0.02em;
+    color: var(--palette-light-blue); max-width: 640px;
+  }
+  .speed-line { position: absolute; left: 0; bottom: 0; height: 8px; width: 100%; background: var(--brand-accent-default); }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <img class="logo" src="../logo/svg/logo-primary-colour-reverse.svg" alt="One Raceway" />
+    <img class="the-one" src="../illustrations/the-one/svg/the-one-orange-two-borders-on-dark.svg" alt="" />
+    <p class="kicker">One Raceway · 2026</p>
+    <h1>Medium length presentation title</h1>
+    <p class="sub">Supporting line in Montserrat Light — one or two sentences at most, letting the title and The One carry the slide.</p>
+    <div class="speed-line"></div>
+  </div>
+</body>
+</html>

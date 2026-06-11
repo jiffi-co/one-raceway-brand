@@ -1,0 +1,33 @@
+One Raceway brand repository — licensing notes (per asset class)
+
+BRAND ASSETS (logo/, illustrations/, brand/, tokens/)
+The One Raceway name, logos, The One graphic, colour palette and all brand
+artwork are the property of One Raceway (One Raceway, 4770 Braidwood Rd,
+Tirrannaville NSW 2580, Australia). They are published here so that One
+Raceway and its appointed partners can produce on-brand material. Use of
+these assets is governed by the engagement with One Raceway; no general
+licence to reuse the marks is granted by this repository being public.
+
+FONTS (fonts/)
+Both families are open-source Google Fonts, self-hosted here under the
+SIL Open Font License, Version 1.1 (redistribution permitted):
+
+  - Goldman (fonts/goldman/) — Copyright 2018 The Goldman Project Authors
+    (https://github.com/magictype/goldman). OFL 1.1; full text in
+    fonts/goldman/LICENSE.
+  - Montserrat (fonts/montserrat/) — Copyright 2024 The Montserrat Project
+    Authors (https://github.com/JulietaUla/Montserrat). OFL 1.1; full text
+    in fonts/montserrat/LICENSE.
+
+ICONS
+The brand uses Google Material Symbols (Outlined, weight 400, grade 0),
+licensed under Apache License 2.0. Icons are not vendored in this repo;
+source them from https://fonts.google.com/icons.
+
+CODE (components/, examples/, scripts/, styles/, generated token files)
+© Jiffi (jiffi.co). Provided for use in One Raceway projects and by
+One Raceway's appointed partners.
+
+PHOTOGRAPHY
+No photography is included yet. Any future imagery/ additions are the
+property of One Raceway and/or the credited photographers.

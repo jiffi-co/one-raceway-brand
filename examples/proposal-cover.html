@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<title>One Raceway — Proposal Cover (A4)</title>
+<link rel="stylesheet" href="../tokens/tokens.css" />
+<link rel="stylesheet" href="../fonts/fonts.css" />
+<style>
+  /* A4 portrait proposal cover. Dark Blue field, The One cropped off the right,
+     Goldman Bold title, orange speed line. Print at 210mm × 297mm. */
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; }
+  body { display: grid; place-items: center; background: #444; }
+  .page {
+    width: 210mm; height: 297mm;
+    background: var(--brand-bg-brand);
+    color: var(--brand-text-inverse);
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .the-one {
+    position: absolute; right: -28mm; top: 30mm; height: 150mm; opacity: 0.95;
+  }
+  .head { padding: 18mm 20mm 0; }
+  .head img { height: 16mm; }
+  .body { padding: 0 20mm; margin-top: auto; margin-bottom: 28mm; position: relative; }
+  .kicker {
+    font-family: var(--type-body), sans-serif; font-weight: 600;
+    font-size: 4mm; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--palette-light-blue); margin-bottom: 6mm;
+  }
+  h1 {
+    font-family: var(--type-display), sans-serif; font-weight: 700;
+    font-size: 17mm; line-height: 1.15; letter-spacing: -0.02em;
+    max-width: 150mm; margin-bottom: 8mm;
+  }
+  .meta {
+    font-family: var(--type-body), sans-serif; font-weight: 300;
+    font-size: 4.2mm; line-height: 1.5; color: var(--palette-light-blue);
+  }
+  .speed-line {
+    position: absolute; left: 0; bottom: 0; height: 3mm; width: 100%;
+    background: var(--brand-accent-default);
+  }
+  .speed-cut {
+    position: absolute; left: 20mm; bottom: 56mm; width: 34mm; height: 2mm;
+    background: var(--brand-accent-default);
+    transform: skewX(var(--shape-skew));
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <header class="head">
+      <img src="../logo/svg/logo-primary-colour-reverse.svg" alt="One Raceway" />
+    </header>
+    <img class="the-one" src="../illustrations/the-one/svg/the-one-orange-two-borders-on-dark.svg" alt="" />
+    <div class="body">
+      <p class="kicker">Partnership proposal</p>
+      <h1>The new home of racing</h1>
+      <div class="speed-cut"></div>
+      <p class="meta">
+        Prepared for [Partner name]<br />
+        One Raceway · 4770 Braidwood Rd, Tirrannaville NSW 2580<br />
+        June 2026
+      </p>
+    </div>
+    <div class="speed-line"></div>
+  </div>
+</body>
+</html>

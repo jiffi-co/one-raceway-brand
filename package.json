@@ -1,0 +1,35 @@
+{
+  "name": "@jiffi-co/one-raceway-brand",
+  "version": "0.1.0",
+  "description": "Brand-as-code system for One Raceway — tokens, fonts, logos, components and brand docs.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "homepage": "https://github.com/jiffi-co/one-raceway-brand",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiffi-co/one-raceway-brand.git"
+  },
+  "exports": {
+    "./tokens": "./tokens/tokens.ts",
+    "./tokens.json": "./tokens/tokens.json",
+    "./css": "./tokens/tokens.css",
+    "./tailwind": "./tailwind.preset.ts",
+    "./fonts": "./fonts/fonts.css",
+    "./globals": "./styles/globals.css",
+    "./components/*": "./components/*"
+  },
+  "files": [
+    "tokens",
+    "fonts",
+    "logo",
+    "illustrations",
+    "components",
+    "examples",
+    "styles",
+    "brand",
+    "tailwind.preset.ts"
+  ],
+  "scripts": {
+    "tokens": "node scripts/generate-tokens.mjs"
+  }
+}

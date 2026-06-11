@@ -1,0 +1,89 @@
+/* GENERATED from tokens/tokens.json by scripts/generate-tokens.mjs — do not edit by hand. */
+
+:root {
+  --palette-dark-blue: #012169;
+  --palette-light-blue: #B9D9EB;
+  --palette-orange: #FF6720;
+  --palette-tarmac: #000A20;
+  --palette-white: #FFFFFF;
+  --palette-light-grey: #BABABF;
+  --palette-grey: #3E4857;
+  --palette-smoke: #F8F8F8;
+  --palette-error: #FF3B20;
+  --type-display: Goldman;
+  --type-body: Montserrat;
+  --type-scale-display-1: 6rem;
+  --type-scale-display-2: 4.5rem;
+  --type-scale-h1: 4rem;
+  --type-scale-h2: 3rem;
+  --type-scale-h3: 2.5rem;
+  --type-scale-h4: 2rem;
+  --type-scale-h5: 1.5rem;
+  --type-scale-h6: 1.25rem;
+  --type-scale-p1: 1.25rem;
+  --type-scale-p2: 1rem;
+  --type-scale-p3: 0.75rem;
+  --type-leading-heading: 1.2;
+  --type-leading-body: 1.4;
+  --type-tracking-heading: -0.02em;
+  --type-tracking-body: 0.02em;
+  --type-tracking-caption: 0em;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --radius-none: 0;
+  --radius-default: 0.25rem;
+  --radius-sm: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-full: 9999px;
+  --shape-skew: -12deg;
+}
+
+/* Semantic aliases — the consumer-facing layer. Override these per mode, never the primitives. */
+:root {
+  --brand-bg-default: var(--palette-white);
+  --brand-bg-subtle: var(--palette-smoke);
+  --brand-bg-tint: var(--palette-light-blue);
+  --brand-bg-brand: var(--palette-dark-blue);
+  --brand-bg-dark: var(--palette-tarmac);
+  --brand-text-primary: var(--palette-tarmac);
+  --brand-text-secondary: var(--palette-grey);
+  --brand-text-muted: var(--palette-light-grey);
+  --brand-text-inverse: var(--palette-white);
+  --brand-text-inverse-muted: var(--palette-light-blue);
+  --brand-text-brand: var(--palette-dark-blue);
+  --brand-text-error: var(--palette-error);
+  --brand-accent-default: var(--palette-orange);
+  --brand-border-default: var(--palette-light-grey);
+  --brand-border-subtle: var(--palette-smoke);
+  --brand-border-inverse: var(--palette-grey);
+  --brand-cta-bg: var(--palette-orange);
+  --brand-cta-text: var(--palette-tarmac);
+  --brand-utility-error: var(--palette-error);
+}
+
+[data-brand-mode="dark"] {
+  --brand-bg-default: #000A20;
+  --brand-bg-subtle: #012169;
+  --brand-bg-tint: #012169;
+  --brand-bg-brand: #012169;
+  --brand-bg-dark: #000A20;
+  --brand-text-primary: #FFFFFF;
+  --brand-text-secondary: #B9D9EB;
+  --brand-text-muted: #BABABF;
+  --brand-text-inverse: #000A20;
+  --brand-text-inverse-muted: #3E4857;
+  --brand-text-brand: #B9D9EB;
+  --brand-border-default: #3E4857;
+  --brand-border-subtle: #012169;
+  --brand-border-inverse: #BABABF;
+}
